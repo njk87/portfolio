@@ -1,0 +1,1 @@
+Will include photos of my artwork and paintings.

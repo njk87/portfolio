@@ -1,0 +1,1 @@
+Two projects from my time working on Cornell Racing FSAE electrical systems. Includes technical report for my telemetry redesign and the PCB design for the optical/inertial ground speed sensor.

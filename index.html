@@ -3,21 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio</title>
-  <style>
-    html {
-      color-scheme: dark;
-      background: #111;
-      color: #e8e8e8;
-      font: 16px/1.5 system-ui, sans-serif;
-    }
-
-    body {
-      margin: 2rem;
-    }
-  </style>
+  <meta name="description" content="Nolan Krukin’s portfolio of power electronics, embedded systems, and PCB design.">
+  <meta name="theme-color" content="#191919">
+  <title>Nolan Krukin — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="viewer.js"></script>
+  <script defer src="assets/vendor/markdown-it.min.js"></script>
+  <script defer src="readmes.js"></script>
 </head>
 <body>
-  <main>work in progress, coming soon!</main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <nav aria-label="Main navigation">
+      <a href="Nolan_Krukin_Resume_12_17_26.pdf">Resume</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">Nolan Krukin</h1>
+      <p>Power Electronics, Embedded Systems, and PCB Design</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-heading">Projects</h2>
+
+      <details class="project-folder">
+        <summary>Formula SAE <span class="folder-toggle" aria-hidden="true"></span></summary>
+        <div class="project-group">
+          <div class="project-readme">
+            <a href="projects/Formula%20SAE/README.md">Read the project README</a>
+          </div>
+
+          <article class="project">
+            <div class="project-copy">
+              <h3>ARG27 Telemetry</h3>
+              <p>A redesign of the team’s ESP32-based low-voltage telemetry system.</p>
+              <p><a href="assets/arg27-telemetry-technical-report.pdf" target="_blank" rel="noopener">Open technical report (PDF) <span aria-hidden="true">↗</span></a></p>
+            </div>
+            <iframe class="report-frame" src="assets/arg27-telemetry-technical-report.pdf#navpanes=0&amp;view=FitH" title="ARG27 Telemetry technical report" loading="lazy"></iframe>
+          </article>
+
+          <article class="project">
+            <div class="project-copy">
+              <h3>Optical Ground Speed Sensor</h3>
+              <p>A single-board prototype that combines image capture, near-infrared lighting, and inertial sensing for ground speed measurement on an FSAE car.</p>
+              <p class="project-detail">Rev A · 81 × 45 mm</p>
+            </div>
+            <figure class="board">
+              <div class="board-stage">
+                <model-viewer src="assets/ground-speed.glb" alt="3D PCB model of the optical ground speed sensor" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="25deg 35deg auto" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%"></model-viewer>
+                <p class="board-status" role="status">Loading PCB model…</p>
+                <noscript><p class="board-status">Enable JavaScript to use the 3D viewer.</p></noscript>
+              </div>
+              <figcaption>
+                <span>3D PCB · Drag to rotate</span>
+                <button type="button" class="reset-view" hidden>Reset view</button>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </details>
+
+      <details class="project-folder">
+        <summary>Fulton Embedded Controls Internship <span class="folder-toggle" aria-hidden="true"></span></summary>
+        <div class="project-group">
+          <div class="project-readme">
+            <a href="projects/Fulton%20Embedded%20Controls%20Internship/README.md">Read the project README</a>
+          </div>
+          <article class="project">
+            <div class="project-copy">
+              <h3>Flyback Power Supply</h3>
+              <p>A flyback switch-mode power supply that converts 120 V AC input to 24 V DC.</p>
+              <p><a href="assets/flyback-project-files.zip" download>Download project files (ZIP)</a></p>
+            </div>
+            <figure class="board">
+              <div class="board-stage">
+                <model-viewer src="assets/flyback.glb" alt="3D PCB model of the flyback power supply" loading="lazy" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="25deg 45deg auto" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%"></model-viewer>
+                <p class="board-status" role="status">Loading PCB model…</p>
+                <noscript><p class="board-status">Enable JavaScript to use the 3D viewer.</p></noscript>
+              </div>
+              <figcaption>
+                <span>3D PCB · Drag to rotate</span>
+                <button type="button" class="reset-view" hidden>Reset view</button>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="project">
+            <div class="project-copy">
+              <h3>Flame Sense</h3>
+              <p>A flame rod sensing circuit that uses flame rectification to detect whether a burner flame is present.</p>
+            </div>
+            <figure class="schematic">
+              <a href="assets/flame-sense.png" target="_blank" rel="noopener" aria-label="Open the full-size Flame Sense schematic image in a new tab">
+                <img src="assets/flame-sense.png" alt="Flame Sense circuit schematic" width="1476" height="857" loading="lazy">
+              </a>
+              <figcaption><span>Schematic</span><a href="assets/flame-sense.png" target="_blank" rel="noopener">Full size <span aria-hidden="true">↗</span></a></figcaption>
+            </figure>
+          </article>
+        </div>
+      </details>
+
+      <details class="project-folder">
+        <summary>Portable Nintendo Wii <span class="folder-toggle" aria-hidden="true"></span></summary>
+        <div class="project-group">
+          <div class="project-readme">
+            <a href="projects/Portable%20Nintendo%20Wii/README.md">Read the project README</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="project-folder">
+        <summary>Concrete Canoe Project Team <span class="folder-toggle" aria-hidden="true"></span></summary>
+        <div class="project-group">
+          <div class="project-readme">
+            <a href="projects/Concrete%20Canoe%20Project%20Team/README.md">Read the project README</a>
+          </div>
+        </div>
+      </details>
+
+      <details class="project-folder">
+        <summary>Artwork <span class="folder-toggle" aria-hidden="true"></span></summary>
+        <div class="project-group">
+          <div class="project-readme">
+            <a href="projects/Artwork/README.md">Read the project README</a>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Nolan Krukin</span>
+    <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
