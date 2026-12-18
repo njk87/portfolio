@@ -1,4 +1,2 @@
-This shows two projects of mine from my internship:
-- Flyback Topology Switch Mode Power Supply, converting 120VAC wall to stable 24VDC at 5A maximum output, 120W.
-- Flame Sense schematic which detects a flame as a failsafe method to turn off gas if there is no flame. Uses the fundamental idea that a flame acts as a high resistance diode along a flame rod.
-I am unable to share my firmware contributions to the main controls repository. I am also unable to share my test plans and other team contributions. The two projects shared were some of my main electrical projects.
+Two projects from my R&D Electrical & Embedded Controls Internship from June to August 2026. I am unable to share my firmware contributions that I made to the main company controls repository. I am also unable to share the test plans and other documentation that I created during my time at the company. The two projects shared here are some of my main electrical projects that I took on independently.
+![alt text](image.png)

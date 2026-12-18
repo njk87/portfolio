@@ -1,1 +1,2 @@
-Two projects from my time working on Cornell Racing FSAE electrical systems. Includes technical report for my telemetry redesign and the PCB design for the optical/inertial ground speed sensor.
+Projects from my time (Sept. 2026 - Present) working on Cornell Racing FSAE electrical systems. Includes technical report for my telemetry redesign and the PCB design for the optical/inertial ground speed sensor.
+![alt text](CURacingLogoWhiteCropped.png)

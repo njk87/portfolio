@@ -167,11 +167,12 @@ a:hover, button:hover { color: #fff; }
 }
 
 .project-readme {
+  display: flow-root;
   color: var(--muted);
   overflow-wrap: anywhere;
 }
 
-.project-readme > * + * { margin-top: .8rem; }
+.project-readme > :not(.project-readme-logo) + * { margin-top: .8rem; }
 
 .project-readme :is(h1, h2, h3, h4, h5, h6) {
   color: var(--text);
@@ -185,6 +186,16 @@ a:hover, button:hover { color: #fff; }
 }
 
 .project-readme img { max-width: 100%; height: auto; }
+
+.project-readme .project-readme-logo {
+  float: right;
+  width: clamp(8rem, 16vw, 12rem);
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+  margin: 0 0 .75rem clamp(1rem, 3vw, 2rem);
+}
+
+.project-readme[data-logo="image.png"] .project-readme-logo { object-fit: cover; }
 
 .project-readme:not([hidden]) + .project {
   margin-top: 1.5rem;
@@ -228,6 +239,27 @@ a:hover, button:hover { color: #fff; }
   border: 1px solid var(--rule);
 }
 
+.board-preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.board-stage model-viewer {
+  position: relative;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.board-stage[data-rendered] model-viewer {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.board-stage[data-rendered] .board-preview { visibility: hidden; }
+
 model-viewer {
   display: block;
   width: 100%;
@@ -268,6 +300,36 @@ figcaption {
   font-size: .8125rem;
 }
 
+.board-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin-bottom: .5rem;
+}
+
+.board-controls button {
+  padding: .35rem .65rem;
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+}
+
+.board-controls button:hover,
+.board-controls button[aria-pressed="true"] {
+  border-color: var(--muted);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.board-view-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .85rem;
+}
+
 .reset-view {
   border: 0;
   padding: 0;
@@ -290,10 +352,12 @@ figcaption {
 .site-footer { color: var(--muted); }
 
 @media (max-width: 700px) {
+  .project-readme .project-readme-logo {
+    display: block;
+    float: none;
+    margin: 0 0 1rem;
+  }
+
   .wrap { width: calc(100% - 2.5rem); }
   .project { grid-template-columns: minmax(0, 1fr); }
-}
-
-@media (scripting: none) {
-  .board-status[role="status"] { display: none; }
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nolan Krukin’s portfolio of power electronics, embedded systems, and PCB design.">
+  <meta name="description" content="Nolan Krukin's Engineering Portfolio">
   <meta name="theme-color" content="#191919">
   <title>Nolan Krukin — Portfolio</title>
   <link rel="stylesheet" href="style.css">
@@ -22,7 +22,7 @@
   <main id="main" class="wrap">
     <section class="intro" aria-labelledby="name">
       <h1 id="name">Nolan Krukin</h1>
-      <p>Power Electronics, Embedded Systems, and PCB Design</p>
+      <p>My Portfolio Consisting of Power Electronics, Embedded Systems, and PCB Design.</p>
     </section>
 
     <section id="projects" aria-labelledby="projects-heading">
@@ -31,14 +31,14 @@
       <details class="project-folder">
         <summary>Formula SAE <span class="folder-toggle" aria-hidden="true"></span></summary>
         <div class="project-group">
-          <div class="project-readme">
+          <div class="project-readme" data-logo="CURacingLogoWhiteCropped.png" data-logo-alt="Cornell Racing">
             <a href="projects/Formula%20SAE/README.md">Read the project README</a>
           </div>
 
           <article class="project">
             <div class="project-copy">
               <h3>ARG27 Telemetry</h3>
-              <p>A redesign of the team’s ESP32-based low-voltage telemetry system.</p>
+              <p>A redesign of the team’s ESP32 based low voltage telemetry system.</p>
               <p><a href="assets/arg27-telemetry-technical-report.pdf" target="_blank" rel="noopener">Open technical report (PDF) <span aria-hidden="true">↗</span></a></p>
             </div>
             <iframe class="report-frame" src="assets/arg27-telemetry-technical-report.pdf#navpanes=0&amp;view=FitH" title="ARG27 Telemetry technical report" loading="lazy"></iframe>
@@ -47,18 +47,26 @@
           <article class="project">
             <div class="project-copy">
               <h3>Optical Ground Speed Sensor</h3>
-              <p>A single-board prototype that combines image capture, near-infrared lighting, and inertial sensing for ground speed measurement on an FSAE car.</p>
+              <p>A single board prototype that combines image capture, near infrared lighting, and inertial sensing for ground speed measurement for autonomous state estimation.</p>
               <p class="project-detail">Rev A · 81 × 45 mm</p>
             </div>
-            <figure class="board">
+            <figure class="board" data-board="ground-speed" data-board-name="optical ground speed sensor" data-assembly="assets/ground-speed.glb?v=11df6a3c">
+              <div class="board-controls" role="group" aria-label="Board view" hidden>
+                <button type="button" data-view="top" data-orbit="0deg 0deg 68%" aria-pressed="true">Top traces</button>
+                <button type="button" data-view="bottom" data-orbit="180deg 180deg 68%" aria-pressed="false">Bottom traces</button>
+                <button type="button" data-view="assembly" data-orbit="25deg 35deg auto" aria-pressed="false">3D assembly</button>
+              </div>
               <div class="board-stage">
-                <model-viewer src="assets/ground-speed.glb" alt="3D PCB model of the optical ground speed sensor" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="25deg 35deg auto" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%"></model-viewer>
-                <p class="board-status" role="status">Loading PCB model…</p>
-                <noscript><p class="board-status">Enable JavaScript to use the 3D viewer.</p></noscript>
+                <img class="board-preview" src="assets/ground-speed-top-traces.webp" alt="Top traces on the optical ground speed sensor" loading="lazy">
+                <model-viewer src="assets/ground-speed-copper.glb" alt="3D PCB model of the optical ground speed sensor" loading="lazy" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="0deg 0deg 68%" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%" inert></model-viewer>
+                <p class="board-status" role="status" hidden>Loading 3D assembly…</p>
               </div>
               <figcaption>
-                <span>3D PCB · Drag to rotate</span>
-                <button type="button" class="reset-view" hidden>Reset view</button>
+                <span class="board-view-links">
+                  <a class="trace-image" href="assets/ground-speed-top-traces.webp" target="_blank" rel="noopener">Full-size trace image <span aria-hidden="true">↗</span></a>
+                  <button type="button" class="reset-view" hidden>Reset view</button>
+                </span>
+                <span class="board-hint" hidden>Drag to rotate · Scroll or pinch to zoom</span>
               </figcaption>
             </figure>
           </article>
@@ -68,24 +76,32 @@
       <details class="project-folder">
         <summary>Fulton Embedded Controls Internship <span class="folder-toggle" aria-hidden="true"></span></summary>
         <div class="project-group">
-          <div class="project-readme">
+          <div class="project-readme" data-logo="image.png" data-logo-alt="Fulton">
             <a href="projects/Fulton%20Embedded%20Controls%20Internship/README.md">Read the project README</a>
           </div>
           <article class="project">
             <div class="project-copy">
               <h3>Flyback Power Supply</h3>
-              <p>A flyback switch-mode power supply that converts 120 V AC input to 24 V DC.</p>
+              <p>A flyback switch mode power supply that converts 120 V AC input to 24 V AC and 24 V DC at 6A.</p>
               <p><a href="assets/flyback-project-files.zip" download>Download project files (ZIP)</a></p>
             </div>
-            <figure class="board">
+            <figure class="board" data-board="flyback" data-board-name="flyback power supply" data-assembly="assets/flyback.glb">
+              <div class="board-controls" role="group" aria-label="Board view" hidden>
+                <button type="button" data-view="top" data-orbit="0deg 0deg 68%" aria-pressed="true">Top traces</button>
+                <button type="button" data-view="bottom" data-orbit="180deg 180deg 68%" aria-pressed="false">Bottom traces</button>
+                <button type="button" data-view="assembly" data-orbit="25deg 45deg auto" aria-pressed="false">3D assembly</button>
+              </div>
               <div class="board-stage">
-                <model-viewer src="assets/flyback.glb" alt="3D PCB model of the flyback power supply" loading="lazy" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="25deg 45deg auto" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%"></model-viewer>
-                <p class="board-status" role="status">Loading PCB model…</p>
-                <noscript><p class="board-status">Enable JavaScript to use the 3D viewer.</p></noscript>
+                <img class="board-preview" src="assets/flyback-top-traces.webp" alt="Top traces on the flyback power supply" loading="lazy">
+                <model-viewer src="assets/flyback-copper.glb" alt="3D PCB model of the flyback power supply" loading="lazy" camera-controls touch-action="pan-y" interaction-prompt="none" camera-orbit="0deg 0deg 68%" min-camera-orbit="auto 0deg 40%" max-camera-orbit="auto 180deg 220%" inert></model-viewer>
+                <p class="board-status" role="status" hidden>Loading 3D assembly…</p>
               </div>
               <figcaption>
-                <span>3D PCB · Drag to rotate</span>
-                <button type="button" class="reset-view" hidden>Reset view</button>
+                <span class="board-view-links">
+                  <a class="trace-image" href="assets/flyback-top-traces.webp" target="_blank" rel="noopener">Full-size trace image <span aria-hidden="true">↗</span></a>
+                  <button type="button" class="reset-view" hidden>Reset view</button>
+                </span>
+                <span class="board-hint" hidden>Drag to rotate · Scroll or pinch to zoom</span>
               </figcaption>
             </figure>
           </article>
